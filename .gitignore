@@ -1,0 +1,8 @@
+config.php
+test-db.php
+database/*.sql
+.env
+.env.*
+.vscode/
+.idea/
+*.log
